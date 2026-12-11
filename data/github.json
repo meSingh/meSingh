@@ -1,13 +1,13 @@
 {
-  "fetched": "2026-12-10",
+  "fetched": "2026-12-11",
   "scope": "private",
   "createdAt": "2012-09-18",
   "followers": 44,
   "publicRepos": 39,
-  "stars": 137,
-  "forks": 73,
-  "contributions": 4795,
-  "privateContributions": 3831,
+  "stars": 138,
+  "forks": 74,
+  "contributions": 4800,
+  "privateContributions": 3836,
   "commitsLastYear": 694,
   "prsLastYear": 240,
   "reviewsLastYear": 0,
@@ -486,7 +486,8 @@
       44,
       10,
       0,
-      1
+      4,
+      2
     ]
   ],
   "firstDay": "2025-12-07",
@@ -494,12 +495,12 @@
     {
       "name": "polinrider-scanner",
       "description": "Detect and clean up after the PolinRider supply-chain campaign: GitHub organizations, personal accounts and macOS, Linux and Windows machines. One binary, dry-run by default.",
-      "stars": 7,
+      "stars": 8,
       "forks": 4,
       "language": "Rust",
       "languageColor": "#dea584",
       "archived": false,
-      "pushed": "2026-12-09"
+      "pushed": "2026-12-10"
     },
     {
       "name": "git.wtf",
@@ -512,6 +513,6 @@
       "pushed": "2026-11-09"
     }
   ],
-  "allTimeCommits": 10226,
-  "allTimePRs": 859
+  "allTimeCommits": 10232,
+  "allTimePRs": 864
 }
